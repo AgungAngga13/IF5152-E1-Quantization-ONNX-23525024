@@ -1,0 +1,27 @@
+{
+  "model": "mobilenet_v2",
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 64,
+  "img_size": 224,
+  "hparams": {
+    "lr": 0.01,
+    "weight_decay": 4e-05
+  },
+  "warmup_epochs": 1,
+  "amp": true,
+  "optimizer": "SGD(momentum=0.9, nesterov=True)",
+  "schedule": "linear warmup + cosine (per step)",
+  "pretrained": "torchvision IMAGENET1K_V1",
+  "dataset": "imagenette2-320",
+  "n_train": 9469,
+  "n_val": 3925,
+  "fp32_val_top1": 97.98726114649682,
+  "train_time_min": 5.860266848405202,
+  "peak_vram_gb": 1.7159380912780762,
+  "params_M": 2.236682,
+  "state_dict_mb": 9.188427,
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "checkpoint": "mobilenet_v2_fp32.pth"
+}

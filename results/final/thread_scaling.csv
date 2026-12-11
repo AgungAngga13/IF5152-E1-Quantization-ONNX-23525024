@@ -1,0 +1,17 @@
+model,variant,1,2,4,scaling_1t,scaling_2t,scaling_4t
+mobilenet_v2,fp32_ort,11.43,6.9556,8.1492,1.0,1.6433,1.4026
+mobilenet_v2,ptq_u8s8_perchannel,11.3655,6.7756,7.8601,1.0,1.6774,1.446
+mobilenet_v2,ptq_u8s8_perchannel_rr,11.3573,6.8543,7.7462,1.0,1.657,1.4662
+mobilenet_v2,ptq_u8s8_pertensor,11.2902,6.7664,7.703,1.0,1.6686,1.4657
+mobilenet_v2,ptq_u8u8_perchannel,15.8249,9.2167,10.3134,1.0,1.717,1.5344
+mobilenet_v2,ptq_u8u8_pertensor_paper,15.8135,9.1699,10.382,1.0,1.7245,1.5232
+mobilenet_v2,qat_w8a7,12.22,8.0433,9.8996,1.0,1.5193,1.2344
+mobilenet_v2,qat_w8a8,11.7231,7.1683,8.4983,1.0,1.6354,1.3795
+resnet18,fp32_ort,55.4997,28.8281,26.8724,1.0,1.9252,2.0653
+resnet18,ptq_u8s8_perchannel,34.6002,19.0852,18.9574,1.0,1.8129,1.8252
+resnet18,ptq_u8s8_perchannel_rr,34.6157,19.0175,18.9538,1.0,1.8202,1.8263
+resnet18,ptq_u8s8_pertensor,34.6031,19.06,18.9359,1.0,1.8155,1.8274
+resnet18,ptq_u8u8_perchannel,52.2494,28.9845,27.7301,1.0,1.8027,1.8842
+resnet18,ptq_u8u8_pertensor_paper,52.141,28.9536,27.7204,1.0,1.8008,1.881
+resnet18,qat_w8a7,36.089,20.5357,21.1843,1.0,1.7574,1.7036
+resnet18,qat_w8a8,35.7496,20.1623,20.4903,1.0,1.7731,1.7447

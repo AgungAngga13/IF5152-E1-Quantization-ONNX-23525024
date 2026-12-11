@@ -1,0 +1,5 @@
+model,config,top1,delta_pp,ci_lo,ci_hi,agreement,kl,file_mb
+resnet18,semua layer INT8,98.4204,0.1019,-0.0764,0.2803,99.6688,0.0009,11.2351
+resnet18,5 layer teratas float,98.3949,0.0764,-0.0764,0.2293,99.7197,0.0009,15.118
+mobilenet_v2,semua layer INT8,97.4777,-0.5096,-0.8153,-0.1783,98.8535,0.0101,2.3823
+mobilenet_v2,5 layer teratas float,97.5287,-0.4586,-0.7643,-0.1274,98.828,0.01,4.2219

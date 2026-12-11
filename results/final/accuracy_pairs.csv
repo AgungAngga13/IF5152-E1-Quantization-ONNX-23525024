@@ -1,0 +1,11 @@
+model,a,b,delta_pp,ci_lo,ci_hi
+resnet18,qat_w8a8,ptq_u8s8_perchannel,-0.1019,-0.4076,0.2038
+resnet18,qat_w8a8,ptq_u8s8_perchannel_rr,-0.5605,-0.9172,-0.2293
+resnet18,qat_w8a7,ptq_u8s8_perchannel_rr,-0.3822,-0.6879,-0.1019
+resnet18,qat_w8a8,qat_w8a7,-0.1783,-0.5096,0.1274
+resnet18,ptq_u8s8_perchannel_rr,ptq_u8s8_perchannel,0.4586,0.1529,0.7898
+mobilenet_v2,qat_w8a8,ptq_u8s8_perchannel,0.3822,0.0255,0.7389
+mobilenet_v2,qat_w8a8,ptq_u8s8_perchannel_rr,-0.5096,-0.8917,-0.1274
+mobilenet_v2,qat_w8a7,ptq_u8s8_perchannel_rr,0.1274,-0.1529,0.4076
+mobilenet_v2,qat_w8a8,qat_w8a7,-0.6369,-0.9936,-0.2803
+mobilenet_v2,ptq_u8s8_perchannel_rr,ptq_u8s8_perchannel,0.8917,0.4841,1.2994

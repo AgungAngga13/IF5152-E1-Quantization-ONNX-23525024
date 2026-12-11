@@ -1,0 +1,27 @@
+{
+  "model": "resnet18",
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 64,
+  "img_size": 224,
+  "hparams": {
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  },
+  "warmup_epochs": 1,
+  "amp": true,
+  "optimizer": "SGD(momentum=0.9, nesterov=True)",
+  "schedule": "linear warmup + cosine (per step)",
+  "pretrained": "torchvision IMAGENET1K_V1",
+  "dataset": "imagenette2-320",
+  "n_train": 9469,
+  "n_val": 3925,
+  "fp32_val_top1": 98.31847133757962,
+  "train_time_min": 4.8830791234970095,
+  "peak_vram_gb": 1.0680789947509766,
+  "params_M": 11.181642,
+  "state_dict_mb": 44.804427,
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "checkpoint": "resnet18_fp32.pth"
+}

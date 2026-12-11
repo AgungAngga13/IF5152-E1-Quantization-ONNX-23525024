@@ -1,0 +1,7 @@
+model,variant,fp32_benar_int8_salah,fp32_salah_int8_benar
+resnet18,ptq_u8u8_pertensor_paper,2,6
+resnet18,ptq_u8s8_perchannel,28,14
+resnet18,qat_w8a8,34,16
+mobilenet_v2,ptq_u8u8_pertensor_paper,37,10
+mobilenet_v2,ptq_u8s8_perchannel,50,15
+mobilenet_v2,qat_w8a8,39,19

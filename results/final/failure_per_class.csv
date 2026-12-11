@@ -1,0 +1,61 @@
+model,variant,kelas,gagal,total
+resnet18,ptq_u8u8_pertensor_paper,tench,0,387
+resnet18,ptq_u8u8_pertensor_paper,English springer,0,395
+resnet18,ptq_u8u8_pertensor_paper,cassette player,0,357
+resnet18,ptq_u8u8_pertensor_paper,chain saw,2,386
+resnet18,ptq_u8u8_pertensor_paper,church,0,409
+resnet18,ptq_u8u8_pertensor_paper,French horn,0,394
+resnet18,ptq_u8u8_pertensor_paper,garbage truck,0,389
+resnet18,ptq_u8u8_pertensor_paper,gas pump,0,419
+resnet18,ptq_u8u8_pertensor_paper,golf ball,0,399
+resnet18,ptq_u8u8_pertensor_paper,parachute,0,390
+resnet18,ptq_u8s8_perchannel,tench,0,387
+resnet18,ptq_u8s8_perchannel,English springer,0,395
+resnet18,ptq_u8s8_perchannel,cassette player,1,357
+resnet18,ptq_u8s8_perchannel,chain saw,5,386
+resnet18,ptq_u8s8_perchannel,church,1,409
+resnet18,ptq_u8s8_perchannel,French horn,8,394
+resnet18,ptq_u8s8_perchannel,garbage truck,3,389
+resnet18,ptq_u8s8_perchannel,gas pump,6,419
+resnet18,ptq_u8s8_perchannel,golf ball,3,399
+resnet18,ptq_u8s8_perchannel,parachute,1,390
+resnet18,qat_w8a8,tench,0,387
+resnet18,qat_w8a8,English springer,0,395
+resnet18,qat_w8a8,cassette player,8,357
+resnet18,qat_w8a8,chain saw,5,386
+resnet18,qat_w8a8,church,2,409
+resnet18,qat_w8a8,French horn,5,394
+resnet18,qat_w8a8,garbage truck,1,389
+resnet18,qat_w8a8,gas pump,9,419
+resnet18,qat_w8a8,golf ball,4,399
+resnet18,qat_w8a8,parachute,0,390
+mobilenet_v2,ptq_u8u8_pertensor_paper,tench,2,387
+mobilenet_v2,ptq_u8u8_pertensor_paper,English springer,0,395
+mobilenet_v2,ptq_u8u8_pertensor_paper,cassette player,1,357
+mobilenet_v2,ptq_u8u8_pertensor_paper,chain saw,7,386
+mobilenet_v2,ptq_u8u8_pertensor_paper,church,0,409
+mobilenet_v2,ptq_u8u8_pertensor_paper,French horn,2,394
+mobilenet_v2,ptq_u8u8_pertensor_paper,garbage truck,5,389
+mobilenet_v2,ptq_u8u8_pertensor_paper,gas pump,11,419
+mobilenet_v2,ptq_u8u8_pertensor_paper,golf ball,0,399
+mobilenet_v2,ptq_u8u8_pertensor_paper,parachute,9,390
+mobilenet_v2,ptq_u8s8_perchannel,tench,1,387
+mobilenet_v2,ptq_u8s8_perchannel,English springer,5,395
+mobilenet_v2,ptq_u8s8_perchannel,cassette player,10,357
+mobilenet_v2,ptq_u8s8_perchannel,chain saw,3,386
+mobilenet_v2,ptq_u8s8_perchannel,church,1,409
+mobilenet_v2,ptq_u8s8_perchannel,French horn,8,394
+mobilenet_v2,ptq_u8s8_perchannel,garbage truck,4,389
+mobilenet_v2,ptq_u8s8_perchannel,gas pump,12,419
+mobilenet_v2,ptq_u8s8_perchannel,golf ball,5,399
+mobilenet_v2,ptq_u8s8_perchannel,parachute,1,390
+mobilenet_v2,qat_w8a8,tench,2,387
+mobilenet_v2,qat_w8a8,English springer,3,395
+mobilenet_v2,qat_w8a8,cassette player,4,357
+mobilenet_v2,qat_w8a8,chain saw,3,386
+mobilenet_v2,qat_w8a8,church,3,409
+mobilenet_v2,qat_w8a8,French horn,6,394
+mobilenet_v2,qat_w8a8,garbage truck,1,389
+mobilenet_v2,qat_w8a8,gas pump,10,419
+mobilenet_v2,qat_w8a8,golf ball,6,399
+mobilenet_v2,qat_w8a8,parachute,1,390

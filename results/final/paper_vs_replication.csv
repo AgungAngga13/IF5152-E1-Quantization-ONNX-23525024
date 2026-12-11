@@ -1,0 +1,5 @@
+klaim,paper,replikasi,catatan
+Penurunan top-1 setelah QAT,"ResNet-50/100/150: -1,5 / -1,4 / -2,1 pp (ImageNet, Tabel 4.1)",resnet18: -0.46 pp; mobilenet_v2: -0.51 pp,"Arsitektur dan dataset berbeda, hanya arah dan besaran yang dibandingkan"
+PTQ per-tensor lebih merugikan model kecil,"Disebut secara kualitatif (Bagian 3), tanpa angka","resnet18: per-tensor +0.10, per-channel +0.03 pp; mobilenet_v2: per-tensor -0.69, per-channel -0.23 pp","Pasangan u8/u8, hanya granularitas yang berbeda"
+Ukuran model,Sekitar 4x lebih kecil,resnet18: 3.98x; mobilenet_v2: 3.68x,Rasio ukuran graf teroptimasi ORT
+Latensi INT8 terhadap FP32,"Mendekati 2x pada Snapdragon 835 (deteksi wajah, Tabel 4.5 dan 4.6)",resnet18: 1.31x; mobilenet_v2: 0.96x,"x86 4 thread, tugas klasifikasi, bukan ARM"
